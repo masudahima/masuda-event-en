@@ -5,49 +5,88 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Où l'on parle anglais — Masuda et Tsuwano</title>
 <meta name="description" content="Centres d'information touristique avec personnel anglophone à Masuda et Tsuwano, aide en anglais à Grand Toit et au centre du patrimoine du Japon de Tsuwano, et visites guidées en anglais sur réservation.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-body{font-family:'Inter','Noto Sans JP',system-ui,sans-serif;margin:0;padding:0;background:#fff;color:#1a1a2e;line-height:1.7}
-header{border-bottom:1px solid #e5e7eb;padding:14px 20px;background:#fff}
-header nav{max-width:720px;margin:0 auto;display:flex;gap:18px;flex-wrap:wrap;font-size:15px;align-items:center}
-header a{color:#2d6a4f;text-decoration:none}
-header a.brand{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:17px;color:#1e4257;margin-right:auto}
-main{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+*{box-sizing:border-box}
+body{font-family:'Inter','Noto Sans JP',system-ui,sans-serif;margin:0;padding:0;background:#fffdf4;color:#1a1a2e;line-height:1.7}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e5e7eb;box-shadow:0 1px 8px rgba(0,0,0,0.06);padding:10px 20px}
+.header-inner{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:17px;color:#1e4257;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:50%}
+nav.pills{display:flex;gap:8px;flex-wrap:wrap}
+nav.pills a{border:2px solid #1e4257;border-radius:999px;padding:3px 14px;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:14px;color:#1e4257;text-decoration:none;background:#fff;transition:background .15s ease,transform .15s ease}
+nav.pills a:hover{background:#f0faf4;transform:translateY(-1px)}
+nav.pills a.lang{background:#ffd864}
+.hero-band{position:relative;overflow:hidden;text-align:center;padding:26px 16px 36px;background:linear-gradient(180deg,#cc99fe 0%,#debeff 48%,#f0e8ff 80%,#fffdf4 100%)}
+.hero-logo-wrap{position:relative;width:88%;max-width:520px;margin:0 auto}
+.hero-logo-wrap::after{content:'';position:absolute;left:50%;bottom:-4px;width:58%;height:12px;border-radius:50%;background:rgba(30,66,87,0.20);filter:blur(4px);transform:translateX(-50%);animation:hero-shadow 3s ease-in-out infinite}
+.hero-logo{position:relative;z-index:1;display:block;width:100%;height:auto;transform-origin:50% 100%;animation:hero-poyoyon 3s ease-in-out infinite}
+@keyframes hero-poyoyon{0%,57%,100%{transform:translateY(0) scale(1,1)}13%{transform:translateY(1px) scale(1.01,0.97)}20%{transform:translateY(2px) scale(1.05,0.90)}30%{transform:translateY(-5px) scale(0.96,1.06)}40%{transform:translateY(0) scale(1.02,0.95)}47%{transform:translateY(-2px) scale(0.99,1.02)}}
+@keyframes hero-shadow{0%,57%,100%{transform:translateX(-50%) scaleX(1);opacity:1}20%{transform:translateX(-50%) scaleX(1.07)}30%{transform:translateX(-50%) scaleX(0.93);opacity:0.55}40%{transform:translateX(-50%) scaleX(1.02)}47%{transform:translateX(-50%) scaleX(0.99);opacity:0.85}}
+.hero-sub{margin:16px auto 0;max-width:560px;font-family:'Zen Maru Gothic',sans-serif;font-size:15px;font-weight:700;color:#1e4257;letter-spacing:0.02em}
+.hero-sparkle{position:absolute;background:#ffc740;clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%);animation:hero-twinkle 3s ease-in-out infinite;pointer-events:none}
+@keyframes hero-twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.82)}}
+.hero-sparkle.sp1{left:9%;top:20%;width:16px;height:16px;animation-duration:3s}
+.hero-sparkle.sp2{right:9%;top:20%;width:16px;height:16px;animation-duration:3.4s;animation-delay:0.7s}
+.hero-sparkle.sp3{left:15%;top:54%;width:12px;height:12px;animation-duration:2.8s;animation-delay:1.3s;background:#ffd864}
+.hero-sparkle.sp4{right:15%;top:54%;width:12px;height:12px;animation-duration:3.2s;animation-delay:0.4s;background:#ffd864}
+.hero-sparkle.sp5{left:4%;top:38%;width:10px;height:10px;animation-duration:2.6s;animation-delay:1.9s;background:#ffe08a}
+.hero-sparkle.sp6{right:4%;top:38%;width:10px;height:10px;animation-duration:3.6s;animation-delay:1s;background:#ffe08a}
+.hero-sparkle.sp7{left:23%;top:9%;width:10px;height:10px;animation-duration:3.1s;animation-delay:0.2s;background:#ffd864}
+.hero-sparkle.sp8{right:23%;top:9%;width:10px;height:10px;animation-duration:2.9s;animation-delay:1.6s;background:#ffd864}
+.mini-band{position:relative;overflow:hidden;height:74px;background:linear-gradient(180deg,#cc99fe 0%,#debeff 55%,#f0e8ff 100%)}
+.seal{position:absolute;right:16px;top:12px;width:86px;height:86px;animation:seal-spin 12s linear infinite;opacity:0.95}
+.mini-band .seal{width:56px;height:56px;top:9px;right:12px}
+@keyframes seal-spin{to{transform:rotate(360deg)}}
+main{max-width:720px;margin:0 auto;padding:30px 20px 48px}
 h1{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:30px;line-height:1.3;margin:0 0 12px;color:#1e4257}
-h2{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:21px;margin:36px 0 10px;color:#1e4257}
+h2{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:21px;margin:38px 0 12px;color:#1e4257;border-bottom:3px dotted #b7e0c6;padding-bottom:7px}
+h2::before{content:'';display:inline-block;width:14px;height:14px;margin-right:9px;background:#ffc740;clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%)}
 p{margin:0 0 14px}
+.cards{display:grid;gap:16px;margin:18px 0 6px}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}.card.wide{grid-column:1/-1}}
+.card{display:block;background:#fff;border:2px solid #1e4257;border-radius:20px;padding:18px 20px;text-decoration:none;color:#1a1a2e;box-shadow:6px 6px 0 #dcefe2;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:8px 10px 0 #dcefe2}
+.card strong{display:block;font-size:17px;margin-bottom:4px;color:#1e4257;font-family:'Zen Maru Gothic',sans-serif;font-weight:900}
+.card span{font-size:14px;color:#6b7280}
 ul{margin:0 0 14px;padding-left:20px}
 li{margin-bottom:6px}
-.note{background:#f0faf4;border:1px solid #b7e0c6;border-radius:12px;padding:14px 18px;font-size:14px;margin:18px 0}
+.soon{color:#6b7280;font-size:14px}
+table{border-collapse:separate;border-spacing:0;margin:0 0 16px;width:100%;font-size:15px;border:2px solid #1e4257;border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid #e5e7eb;padding:9px 12px;text-align:left;background:#fff}
+tr:last-child td{border-bottom:none}
+th{background:#e7f3ea;color:#1e4257;font-family:'Zen Maru Gothic',sans-serif;font-weight:700}
+.note{background:#f0faf4;border:2px solid #b7e0c6;border-radius:16px;padding:14px 18px;font-size:14px;margin:18px 0}
 .pill{display:inline-block;background:#ffd864;color:#1b4332;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin-left:8px;vertical-align:middle}
-footer{background:#1e4257;padding:20px;font-size:13px;color:#fff}
+footer{background:#1e4257;border-top:4px solid #ffd864;padding:20px;font-size:13px;color:#fff}
 footer div{max-width:720px;margin:0 auto}
 footer a{color:#ffd864}
 a{color:#2d6a4f}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.hero-logo,.hero-logo-wrap::after,.hero-sparkle,.seal{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <header>
-<nav>
-<a class="brand" href="index.html">Guide Masuda &amp; Iwami</a>
-<a href="access.html">Venir à Masuda</a>
-<a href="kagura.html">Kagura d'Iwami</a>
-<a href="practical.html">Aide en anglais</a>
-<a href="../practical.html">English</a>
-</nav>
+<div class="header-inner">
+<a class="brand" href="index.html"><img src="https://mrscrbscfktbcpgvajmc.supabase.co/storage/v1/object/public/event-images/icon-full.png" alt=""> Guide Masuda &amp; Iwami</a>
+<nav class="pills"><a href="access.html">Venir à Masuda</a><a href="kagura.html">Kagura d'Iwami</a><a href="practical.html">Aide en anglais</a><a class="lang" href="../practical.html">English</a></nav>
+</div>
 </header>
+<div class="mini-band"><span class="hero-sparkle sp1" aria-hidden="true"></span><span class="hero-sparkle sp2" aria-hidden="true"></span><span class="hero-sparkle sp3" aria-hidden="true"></span><span class="hero-sparkle sp4" aria-hidden="true"></span><span class="hero-sparkle sp5" aria-hidden="true"></span><span class="hero-sparkle sp6" aria-hidden="true"></span><span class="hero-sparkle sp7" aria-hidden="true"></span><span class="hero-sparkle sp8" aria-hidden="true"></span><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="seal-circle" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="49" fill="#fffdf4" stroke="#1e4257" stroke-width="2"/><text font-family="'Zen Maru Gothic',sans-serif" font-size="10.5" font-weight="700" fill="#1e4257" letter-spacing="2.5"><textPath href="#seal-circle">MASUDA · IWAMI · TRAVEL GUIDE · </textPath></text><path d="M50 38 L53.5 46.5 L62 50 L53.5 53.5 L50 62 L46.5 53.5 L38 50 L46.5 46.5 Z" fill="#ffc740"/></svg></div>
 <main>
 <h1>Où l'on parle anglais</h1>
 <p>Masuda et Tsuwano sont de petites villes, mais vous n'y serez pas livré à vous-même. Toutes deux disposent de centres d'information touristique certifiés par l'Office national du tourisme japonais (JNTO), avec du personnel anglophone, et des visites guidées en anglais peuvent être réservées à Tsuwano.</p>
 
-<h2>À Masuda</h2>
+<h2 class="reveal">À Masuda</h2>
 <p><strong>Centre d'information touristique de la ville de Masuda</strong><span class="pill">Anglais OK</span><br>
 Au 1er étage du bâtiment EAGA, juste devant la gare JR de Masuda — le même bâtiment que le kagura du samedi soir. Le personnel anglophone y est présent en permanence.<br>
 Ouvert de 9h00 à 17h30. Fermé du 29 décembre au 3 janvier.</p>
 <p><strong>Grand Toit — centre d'art de Shimane</strong><span class="pill">Anglais OK</span><br>
 Une aide en anglais est disponible au centre, et son site officiel comporte des pages complètes en anglais. Le musée d'art d'Iwami est ouvert de 9h30 à 18h00 (fermé le mardi) ; le centre lui-même est ouvert de 9h00 à 22h00.</p>
 
-<h2>À Tsuwano</h2>
+<h2 class="reveal">À Tsuwano</h2>
 <p><strong>Centre d'information touristique de Tsuwano</strong><span class="pill">Anglais OK</span><br>
 Dans le bâtiment de la gare JR de Tsuwano. Le personnel anglophone y est présent en permanence.<br>
 Ouvert de 9h00 à 17h00, tous les jours de l'année.</p>
@@ -55,13 +94,13 @@ Ouvert de 9h00 à 17h00, tous les jours de l'année.</p>
 Une aide en anglais est disponible au centre, avec notamment un concierge anglophone et un guide en anglais du Tsuwano Hyakkeizu, le célèbre album de peintures du vieux Tsuwano qui y est exposé.<br>
 Ouvert de 9h00 à 17h00. Fermé le lundi (ou le lendemain si le lundi est un jour férié). Entrée gratuite.</p>
 
-<h2>Visites guidées en anglais</h2>
+<h2 class="reveal">Visites guidées en anglais</h2>
 <ul>
 <li><strong>Tsuwano Kanko Guide Club</strong> — visites guidées à pied des vieilles rues de Tsuwano, du sanctuaire Taikodani Inari, des ruines du château et de l'ancienne maison de Mori Ogai, avec guidage en anglais. Environ 2 heures, à partir de 3 500 yens par groupe (1 à 9 personnes). Réservation obligatoire, auprès de l'association touristique de la ville de Tsuwano.</li>
 <li><strong>Iwami SGG Club</strong> — guides bénévoles pour la ville de Masuda et la ville de Tsuwano. Le guidage est gratuit ; réservation obligatoire. Contact via le centre d'information touristique de Masuda (tél. +81-856-31-0331).</li>
 </ul>
 
-<h2>En ligne, avant de partir</h2>
+<h2 class="reveal">En ligne, avant de partir</h2>
 <ul>
 <li><a href="https://hagiiwami.jp/en/">Aéroport de Hagi-Iwami — site officiel en anglais</a></li>
 <li><a href="https://www.grandtoit.jp/en/about-en/">Grand Toit — site officiel en anglais</a></li>
@@ -74,5 +113,8 @@ Ouvert de 9h00 à 17h00. Fermé le lundi (ou le lendemain si le lundi est un jou
 <div>Guide de voyage Masuda &amp; Iwami — un guide de la ville de Masuda, préfecture de Shimane, Japon.<br>
 Calendrier local des événements (en japonais) : <a href="https://masuda-event.com/">masuda-event.com</a></div>
 </footer>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:0.1});els.forEach(function(e){io.observe(e)})})();
+</script>
 </body>
 </html>

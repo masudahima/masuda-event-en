@@ -5,61 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iwami Kagura in Masuda — Saturday Night Performances &amp; Festivals</title>
 <meta name="description" content="What Iwami Kagura is, and where to watch it in Masuda City: Saturday night performances at the EAGA building in front of Masuda Station, the annual joint festival at Grand Toit, and autumn shrine festivals.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-body{font-family:'Inter','Noto Sans JP',system-ui,sans-serif;margin:0;padding:0;background:#fff;color:#1a1a2e;line-height:1.7}
-header{border-bottom:1px solid #e5e7eb;padding:14px 20px;background:#fff}
-header nav{max-width:720px;margin:0 auto;display:flex;gap:18px;flex-wrap:wrap;font-size:15px;align-items:center}
-header a{color:#2d6a4f;text-decoration:none}
-header a.brand{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:17px;color:#1e4257;margin-right:auto}
-main{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+*{box-sizing:border-box}
+body{font-family:'Inter','Noto Sans JP',system-ui,sans-serif;margin:0;padding:0;background:#fffdf4;color:#1a1a2e;line-height:1.7}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e5e7eb;box-shadow:0 1px 8px rgba(0,0,0,0.06);padding:10px 20px}
+.header-inner{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:17px;color:#1e4257;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:50%}
+nav.pills{display:flex;gap:8px;flex-wrap:wrap}
+nav.pills a{border:2px solid #1e4257;border-radius:999px;padding:3px 14px;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:14px;color:#1e4257;text-decoration:none;background:#fff;transition:background .15s ease,transform .15s ease}
+nav.pills a:hover{background:#f0faf4;transform:translateY(-1px)}
+nav.pills a.lang{background:#ffd864}
+.hero-band{position:relative;overflow:hidden;text-align:center;padding:26px 16px 36px;background:linear-gradient(180deg,#cc99fe 0%,#debeff 48%,#f0e8ff 80%,#fffdf4 100%)}
+.hero-logo-wrap{position:relative;width:88%;max-width:520px;margin:0 auto}
+.hero-logo-wrap::after{content:'';position:absolute;left:50%;bottom:-4px;width:58%;height:12px;border-radius:50%;background:rgba(30,66,87,0.20);filter:blur(4px);transform:translateX(-50%);animation:hero-shadow 3s ease-in-out infinite}
+.hero-logo{position:relative;z-index:1;display:block;width:100%;height:auto;transform-origin:50% 100%;animation:hero-poyoyon 3s ease-in-out infinite}
+@keyframes hero-poyoyon{0%,57%,100%{transform:translateY(0) scale(1,1)}13%{transform:translateY(1px) scale(1.01,0.97)}20%{transform:translateY(2px) scale(1.05,0.90)}30%{transform:translateY(-5px) scale(0.96,1.06)}40%{transform:translateY(0) scale(1.02,0.95)}47%{transform:translateY(-2px) scale(0.99,1.02)}}
+@keyframes hero-shadow{0%,57%,100%{transform:translateX(-50%) scaleX(1);opacity:1}20%{transform:translateX(-50%) scaleX(1.07)}30%{transform:translateX(-50%) scaleX(0.93);opacity:0.55}40%{transform:translateX(-50%) scaleX(1.02)}47%{transform:translateX(-50%) scaleX(0.99);opacity:0.85}}
+.hero-sub{margin:16px auto 0;max-width:560px;font-family:'Zen Maru Gothic',sans-serif;font-size:15px;font-weight:700;color:#1e4257;letter-spacing:0.02em}
+.hero-sparkle{position:absolute;background:#ffc740;clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%);animation:hero-twinkle 3s ease-in-out infinite;pointer-events:none}
+@keyframes hero-twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.82)}}
+.hero-sparkle.sp1{left:9%;top:20%;width:16px;height:16px;animation-duration:3s}
+.hero-sparkle.sp2{right:9%;top:20%;width:16px;height:16px;animation-duration:3.4s;animation-delay:0.7s}
+.hero-sparkle.sp3{left:15%;top:54%;width:12px;height:12px;animation-duration:2.8s;animation-delay:1.3s;background:#ffd864}
+.hero-sparkle.sp4{right:15%;top:54%;width:12px;height:12px;animation-duration:3.2s;animation-delay:0.4s;background:#ffd864}
+.hero-sparkle.sp5{left:4%;top:38%;width:10px;height:10px;animation-duration:2.6s;animation-delay:1.9s;background:#ffe08a}
+.hero-sparkle.sp6{right:4%;top:38%;width:10px;height:10px;animation-duration:3.6s;animation-delay:1s;background:#ffe08a}
+.hero-sparkle.sp7{left:23%;top:9%;width:10px;height:10px;animation-duration:3.1s;animation-delay:0.2s;background:#ffd864}
+.hero-sparkle.sp8{right:23%;top:9%;width:10px;height:10px;animation-duration:2.9s;animation-delay:1.6s;background:#ffd864}
+.mini-band{position:relative;overflow:hidden;height:74px;background:linear-gradient(180deg,#cc99fe 0%,#debeff 55%,#f0e8ff 100%)}
+.seal{position:absolute;right:16px;top:12px;width:86px;height:86px;animation:seal-spin 12s linear infinite;opacity:0.95}
+.mini-band .seal{width:56px;height:56px;top:9px;right:12px}
+@keyframes seal-spin{to{transform:rotate(360deg)}}
+main{max-width:720px;margin:0 auto;padding:30px 20px 48px}
 h1{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:30px;line-height:1.3;margin:0 0 12px;color:#1e4257}
-h2{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:21px;margin:36px 0 10px;color:#1e4257}
+h2{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:21px;margin:38px 0 12px;color:#1e4257;border-bottom:3px dotted #b7e0c6;padding-bottom:7px}
+h2::before{content:'';display:inline-block;width:14px;height:14px;margin-right:9px;background:#ffc740;clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%)}
 p{margin:0 0 14px}
-.cards{display:grid;gap:14px;margin:18px 0 6px}
-@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
-.card{display:block;background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px 18px;text-decoration:none;color:#1a1a2e;box-shadow:0 1px 3px rgba(0,0,0,0.07)}
-.card:hover{box-shadow:0 4px 12px rgba(0,0,0,0.09)}
-.card strong{display:block;font-size:17px;margin-bottom:4px;color:#1e4257;font-family:'Zen Maru Gothic',sans-serif}
+.cards{display:grid;gap:16px;margin:18px 0 6px}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}.card.wide{grid-column:1/-1}}
+.card{display:block;background:#fff;border:2px solid #1e4257;border-radius:20px;padding:18px 20px;text-decoration:none;color:#1a1a2e;box-shadow:6px 6px 0 #dcefe2;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:8px 10px 0 #dcefe2}
+.card strong{display:block;font-size:17px;margin-bottom:4px;color:#1e4257;font-family:'Zen Maru Gothic',sans-serif;font-weight:900}
 .card span{font-size:14px;color:#6b7280}
 ul{margin:0 0 14px;padding-left:20px}
 li{margin-bottom:6px}
 .soon{color:#6b7280;font-size:14px}
-table{border-collapse:collapse;margin:0 0 16px;width:100%;font-size:15px}
-th,td{border:1px solid #e5e7eb;padding:8px 10px;text-align:left;background:#fff}
-th{background:#f0faf4;color:#1b4332}
-.note{background:#f0faf4;border:1px solid #b7e0c6;border-radius:12px;padding:14px 18px;font-size:14px;margin:18px 0}
+table{border-collapse:separate;border-spacing:0;margin:0 0 16px;width:100%;font-size:15px;border:2px solid #1e4257;border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid #e5e7eb;padding:9px 12px;text-align:left;background:#fff}
+tr:last-child td{border-bottom:none}
+th{background:#e7f3ea;color:#1e4257;font-family:'Zen Maru Gothic',sans-serif;font-weight:700}
+.note{background:#f0faf4;border:2px solid #b7e0c6;border-radius:16px;padding:14px 18px;font-size:14px;margin:18px 0}
 .pill{display:inline-block;background:#ffd864;color:#1b4332;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin-left:8px;vertical-align:middle}
-footer{background:#1e4257;padding:20px;font-size:13px;color:#fff}
+footer{background:#1e4257;border-top:4px solid #ffd864;padding:20px;font-size:13px;color:#fff}
 footer div{max-width:720px;margin:0 auto}
 footer a{color:#ffd864}
 a{color:#2d6a4f}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.hero-logo,.hero-logo-wrap::after,.hero-sparkle,.seal{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <header>
-<nav>
-<a class="brand" href="index.html">Masuda &amp; Iwami Travel Guide</a>
-<a href="access.html">Getting Here</a>
-<a href="kagura.html">Iwami Kagura</a>
-<a href="practical.html">English Support</a>
-<a href="fr/kagura.html">Français</a>
-</nav>
+<div class="header-inner">
+<a class="brand" href="index.html"><img src="https://mrscrbscfktbcpgvajmc.supabase.co/storage/v1/object/public/event-images/icon-full.png" alt=""> Masuda &amp; Iwami Travel Guide</a>
+<nav class="pills"><a href="access.html">Getting Here</a><a href="kagura.html">Iwami Kagura</a><a href="practical.html">English Support</a><a class="lang" href="fr/kagura.html">Français</a></nav>
+</div>
 </header>
+<div class="mini-band"><span class="hero-sparkle sp1" aria-hidden="true"></span><span class="hero-sparkle sp2" aria-hidden="true"></span><span class="hero-sparkle sp3" aria-hidden="true"></span><span class="hero-sparkle sp4" aria-hidden="true"></span><span class="hero-sparkle sp5" aria-hidden="true"></span><span class="hero-sparkle sp6" aria-hidden="true"></span><span class="hero-sparkle sp7" aria-hidden="true"></span><span class="hero-sparkle sp8" aria-hidden="true"></span><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="seal-circle" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="49" fill="#fffdf4" stroke="#1e4257" stroke-width="2"/><text font-family="'Zen Maru Gothic',sans-serif" font-size="10.5" font-weight="700" fill="#1e4257" letter-spacing="2.5"><textPath href="#seal-circle">MASUDA · IWAMI · TRAVEL GUIDE · </textPath></text><path d="M50 38 L53.5 46.5 L62 50 L53.5 53.5 L50 62 L46.5 53.5 L38 50 L46.5 46.5 Z" fill="#ffc740"/></svg></div>
 <main>
 <h1>Iwami Kagura in Masuda</h1>
 <p>If you see one thing in Masuda, make it this. On Saturday nights in front of the station, local dancers in gorgeous embroidered costumes whirl to fast flute and drum music, acting out the myths of the gods — and the highlight is a battle with a giant eight-headed serpent.</p>
 
-<h2>What is Iwami Kagura?</h2>
+<h2 class="reveal">What is Iwami Kagura?</h2>
 <p>Kagura literally means "entertaining the gods": a sacred dance and music ritual performed at Shinto shrines, telling stories from Japan's earliest chronicles, the Kojiki and Nihon Shoki. It has long been performed at local festivals in thanks for the harvest and in prayer for the year ahead.</p>
 <p>The Iwami region's style is known for its fast-paced music and dance, gorgeous costumes and simple stories that anyone can follow. The costumes, masks and the great serpent bodies are handmade from Sekishu washi paper, light enough for the quick, dynamic movement. More than 130 volunteer troupes (shachu) of local residents keep the tradition alive, practising in the evenings after work.</p>
 <p>The signature play is <strong>Orochi</strong>: the god Susanoo tricks the eight-headed serpent Yamata-no-Orochi into drinking strong sake, then slays it. The serpent dance — eight long paper bodies moving as one — is unforgettable.</p>
 <p>Iwami Kagura is recognised by Japan's Agency for Cultural Affairs as a Japan Heritage story, "A Mythical World Where Gods and Demons are Alive — Kagura, Passed Down Through the Generations in Iwami."</p>
 
-<h2>Where to watch it in Masuda</h2>
-<h2 style="font-size:18px;margin-top:22px">1. Iwami Night Kagura — in front of Masuda Station</h2>
+<h2 class="reveal">Where to watch it in Masuda</h2>
+<h2 class="reveal" style="font-size:18px;margin-top:22px">1. Iwami Night Kagura — in front of Masuda Station</h2>
 <p>The easiest way to see kagura in Masuda. Performances are held on Saturday nights at the EAGA building, directly in front of JR Masuda Station (Grand Hall, 3rd floor).</p>
-<table>
+<table class="reveal">
 <tr><th>Season</th><td>April–August and January–March, most Saturdays (the series pauses September–November, when troupes perform at shrine festivals; there is a special year-end performance in December)</td></tr>
 <tr><th>Time</th><td>Doors 19:00, performance 19:30–21:00 (about 1.5 hours, usually two plays)</td></tr>
 <tr><th>Admission</th><td>¥1,200 (junior high school age and over) / ¥500 elementary school children / preschoolers free. Masuda residents ¥1,000.</td></tr>
@@ -67,15 +96,18 @@ a{color:#2d6a4f}
 </table>
 <p>Each date has its own troupe and plays, published in Masuda City's official annual schedule (Japanese, PDF): <a href="https://www.city.masuda.lg.jp/material/files/group/6/yokagura_nittei2026.pdf">Iwami Night Kagura — Masuda schedule</a>.</p>
 
-<h2 style="font-size:18px;margin-top:22px">2. Grand Toit — the annual joint festival</h2>
+<h2 class="reveal" style="font-size:18px;margin-top:22px">2. Kagura with dinner — MASCOS HOTEL</h2>
+<p>Once a month, MASCOS HOTEL — the hot-spring hotel in front of Masuda Station — hosts "Dinner &amp; Iwami Kagura" in its bar and dining room: a full performance with your evening meal. It is held on the first Friday of every month, starting at 19:00. Watching is free (one order per person is required, and tips for the performers are welcome); a special kagura dinner course (¥6,600) can be booked by phone at least a week in advance. Dates are listed on Masuda's official kagura schedule: <a href="https://masudashi.com/iwami-kagura/kagura-schedule/">Kagura performance calendar (Japanese)</a>.</p>
+
+<h2 class="reveal" style="font-size:18px;margin-top:22px">3. Grand Toit — the annual joint festival</h2>
 <p>Every May, troupes from across Masuda and guest troupes gather at Grand Toit (Shimane Arts Center) for the Masuda Iwami Kagura Joint Performance Festival, a full day of signature plays in the Grand Hall. It is the centrepiece of MASUDA Iwami Kagura WEEK, held around Iwami Kagura Day on 20 May. Grand Toit also stages individual kagura productions during the year — check its event listings.</p>
 
-<h2 style="font-size:18px;margin-top:22px">3. Shrine festivals in autumn</h2>
+<h2 class="reveal" style="font-size:18px;margin-top:22px">4. Shrine festivals in autumn</h2>
 <p>From September to November, the Saturday night series rests because the troupes are busy performing dedication kagura (hono kagura) at the autumn festivals of shrines in each district — kagura in its original setting.</p>
 
-<div class="note">Good to know: unlike many traditional arts, cheering the performers is welcome at Iwami Kagura. The stories are told in an older form of Japanese, but the action, music and spectacle carry the story on their own.</div>
+<div class="note reveal">Good to know: unlike many traditional arts, cheering the performers is welcome at Iwami Kagura. The stories are told in an older form of Japanese, but the action, music and spectacle carry the story on their own.</div>
 
-<h2>Official links</h2>
+<h2 class="reveal">Official links</h2>
 <ul>
 <li><a href="https://www.kankou-shimane.com/en/wp-content/themes/navi_en/brochure/IwamiKagura-LivingTradition.pdf">A Beginner's Guide to Iwami Kagura (official English brochure, PDF)</a></li>
 <li><a href="https://www.kankou-shimane.com/en/highlights/10934">Shimane Tourism — Japan Heritage: Iwami Kagura (English)</a></li>
@@ -88,5 +120,8 @@ a{color:#2d6a4f}
 <div>Masuda &amp; Iwami Travel Guide — an English guide to Masuda City, Shimane, Japan.<br>
 Local events calendar (Japanese): <a href="https://masuda-event.com/">masuda-event.com</a></div>
 </footer>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:0.1});els.forEach(function(e){io.observe(e)})})();
+</script>
 </body>
 </html>
