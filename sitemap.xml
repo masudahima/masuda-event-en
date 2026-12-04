@@ -85,6 +85,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/hagi.html"/>
   </url>
   <url>
+    <loc>https://en.masuda-event.com/itineraries.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/itineraries.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/itineraries.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/itineraries.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/itineraries.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/itineraries.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/itineraries.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/itineraries.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/events.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/events.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/events.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/events.html"/>
+  </url>
+  <url>
     <loc>https://en.masuda-event.com/practical.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/practical.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/practical.html"/>
