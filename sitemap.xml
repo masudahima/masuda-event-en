@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://en.masuda-event.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/access.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/access.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/access.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/access.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/access.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/access.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/access.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/access.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/kagura.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/kagura.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/kagura.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/kagura.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/kagura.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/kagura.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/kagura.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/kagura.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/practical.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/practical.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/practical.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/practical.html"/>
+  </url>
+  <url>
+    <loc>https://en.masuda-event.com/fr/practical.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.masuda-event.com/practical.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://en.masuda-event.com/fr/practical.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.masuda-event.com/practical.html"/>
+  </url>
+</urlset>
